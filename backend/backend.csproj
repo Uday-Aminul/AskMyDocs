@@ -24,4 +24,11 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.0.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="Experimental Code\**" />
+    <Content Remove="Experimental Code\**" />
+    <None Remove="Experimental Code\**" />
+    <EmbeddedResource Remove="Experimental Code\**" />
+  </ItemGroup>
+
 </Project>

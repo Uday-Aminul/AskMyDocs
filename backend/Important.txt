@@ -1,0 +1,2 @@
+1. All types of files should have their own code with which their Id will start.
+2. 
